@@ -1,6 +1,6 @@
 # IA privada pronta
 
-[![IA privada pronta](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-privada-pronta/guia/)
+[![IA privada pronta](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-privada-pronta/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
