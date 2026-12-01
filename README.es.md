@@ -20,7 +20,7 @@ Este kit pone una IA a conversar contigo en tu propio ordenador, sin proveedores
 
 ## Requisitos
 
-- Git para clonar, o [descarga el ZIP](https://github.com/linnoff88-dev/ia-privada-pronta/archive/refs/heads/main.zip) y extrae la carpeta.
+- Git para clonar, o [descarga el ZIP](https://github.com/linnoff88-dev/arckhe-ia-privada-pronta/archive/refs/heads/main.zip) y extrae la carpeta.
 - Python 3.10 o superior: [instalador oficial](https://www.python.org/downloads/).
 - [Ollama instalado](https://ollama.com/download), en Linux, macOS o Windows.
 - Para el modelo predeterminado: aproximadamente **2 GB de descarga**, se recomiendan **8 GB de RAM**, espacio libre para los pesos y recursos para el sistema. El contexto predeterminado es de 2048; el consumo real depende del entorno de ejecución. La GPU es opcional: la CPU funciona, con un rendimiento distinto.

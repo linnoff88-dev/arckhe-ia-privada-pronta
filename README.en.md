@@ -20,7 +20,7 @@ This kit lets you chat with an AI on your own computer, without an external infe
 
 ## Requirements
 
-- Git to clone, or [download the ZIP](https://github.com/linnoff88-dev/ia-privada-pronta/archive/refs/heads/main.zip) and extract the folder.
+- Git to clone, or [download the ZIP](https://github.com/linnoff88-dev/arckhe-ia-privada-pronta/archive/refs/heads/main.zip) and extract the folder.
 - Python 3.10 or later: [official installer](https://www.python.org/downloads/).
 - [Ollama installed](https://ollama.com/download) on Linux, macOS, or Windows.
 - For the default model: approximately **2 GB to download**, **8 GB of RAM recommended**, free space for the weights, and resources for the system. Default context: 2048; actual usage depends on the runtime. A GPU is optional: CPU works, with different performance.
