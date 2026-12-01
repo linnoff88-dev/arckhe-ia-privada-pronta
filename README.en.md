@@ -1,12 +1,12 @@
 # Private AI Ready
 
-[![Private AI Ready](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![Private AI Ready](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-privada-pronta/
 
 **🇧🇷 [Português](../../README.md) · 🇺🇸 [English](README.md) · 🇪🇸 [Español](../es/)**
 
 [🎬 Video: talk to your AI without internet (audio in Portuguese).](https://www.youtube.com/watch?v=TJ9omYZdIrE)
 
-Full guide: https://linnoff88-dev.github.io/
+Full guide: https://linnoff88-dev.github.io/arckhe-ia-privada-pronta/
 
 **Real Linux validation:** execution without external network access, a conversation with context, and shutdown of the dedicated processes were confirmed. All 14 software tests passed. The lightweight model got the document calculation wrong; the result is recorded without changing the answer key. See [the full results](../../verificacao/STATUS.md).
 
@@ -38,7 +38,7 @@ On Windows, use `py` instead of `python3` if needed. After installing Python or 
 ## Install and chat
 
 ```bash
-git clone https://github.com/linnoff88-dev/ia-privada-pronta.git
+git clone https://github.com/linnoff88-dev/arckhe-ia-privada-pronta.git
 cd ia-privada-pronta
 python3 ia.py diagnostico
 python3 ia.py preparar

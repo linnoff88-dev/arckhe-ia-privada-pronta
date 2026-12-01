@@ -1,12 +1,12 @@
 # IA privada lista
 
-[![IA privada lista](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![IA privada lista](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-privada-pronta/
 
 **🇧🇷 [Português](../../README.md) · 🇺🇸 [English](../../README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 [🎬 Video: conversa con tu IA sin internet (audio en portugués).](https://www.youtube.com/watch?v=TJ9omYZdIrE)
 
-Guía completa: https://linnoff88-dev.github.io/
+Guía completa: https://linnoff88-dev.github.io/arckhe-ia-privada-pronta/
 
 **Validación real en Linux:** se confirmó la ejecución sin red externa, la conversación con contexto y el cierre de los procesos propios. Pasaron las 14 pruebas de software. El modelo ligero se equivocó en el ejercicio de cálculo del documento; el resultado está registrado, sin cambiar la respuesta correcta. Consulta [los resultados completos](../../verificacao/STATUS.md).
 
@@ -38,7 +38,7 @@ En Windows, usa `py` en lugar de `python3` si hace falta. Después de instalar P
 ## Instalar y conversar
 
 ```bash
-git clone https://github.com/linnoff88-dev/ia-privada-pronta.git
+git clone https://github.com/linnoff88-dev/arckhe-ia-privada-pronta.git
 cd ia-privada-pronta
 python3 ia.py diagnostico
 python3 ia.py preparar
